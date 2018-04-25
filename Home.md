@@ -45,6 +45,9 @@ the process of a rewrite.
 
 `/spells/beast_abilities/` contains the spells that Magic mobs will use while under attack or ambiently.
 
+
+`/attributes/` contains all the internal attributes that mages can have.
+
 ## Servers
 
 Feel free to add your BetterPotter server to this list!
