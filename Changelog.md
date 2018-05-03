@@ -1,9 +1,3 @@
 # Changelog
 
-## Version 1.0.1
-
-FantasticBeasts and BetterPotter merge update.
-
-## Version 1.0.0
-
-Initial release.
+Changelog updates are too difficult to keep via wiki on a per-version basis, so I moved the changelog over to ()[https://github.com/grisstyl/BetterPotter/blob/master/changelog.md]
