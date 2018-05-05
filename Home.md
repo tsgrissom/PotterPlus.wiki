@@ -61,9 +61,6 @@ the process of a rewrite.
 `/spells/spells/` contain the usable spells that players can cast.
 
 
-`/spells/spells/not_canon/` contains the spells which are either fictional in the Harry Potter universe or are unnamed spells from the lore with a Latin incantation.
-
-
 `/wands/` contains the wands that people can obtain as vessels for casting spells.
 
 
