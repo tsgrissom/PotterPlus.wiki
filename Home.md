@@ -16,60 +16,6 @@
 * For Magic support, visit the [RPG MC Central Discord](https://discord.gg/KG8Tr4b) or ask on the [Magic thread](https://www.spigotmc.org/threads/magic.28645/)
 * For BetterPotter support, message me on Discord @ *Tyler#6978*
 
-## File structure
-
-The key to understanding and configuring your installation of BetterPotter is to know the file structure.
-
-
-`/attributes/` contains all the internal attributes that mages can have.
-
-
-`/defaults/` contain Magic plugin configuration defaults as a reference point.
-
-
-`/defaults/potter/` contains the default Potter files for reference while developing the configuration.
-
-
-`/effects/mobs/` contain effects that mobs use.
-
-
-`/materials/` contain material sets.
-
-
-`/messages/` contains most of the plugin messages.
-
-
-`/mobs/` contains all of the Magic mobs I have designed.
-
-
-`/paths/` contains the paths of each year.
-
-
-`/spells/` contains the spells of the plugin.
-
-
-`/spells/beast_abilities/` contains the spells that Magic mobs will use while under attack or ambiently.
-
-
-`/spells/item_abilities/` contains the spells that Magic items utilize as their ability.
-
-
-`/spells/other/` contains various specialty spells, along with those that are enabled, disabled, or are in
-the process of a rewrite.
-
-
-`/spells/spells/` contain the usable spells that players can cast.
-
-
-`/wands/` contains the wands that people can obtain as vessels for casting spells.
-
-
-`/wands/items/` contains all of the items that aren't necessarily "wands"
-
-
-`/wands/upgrades/` contains all of the upgrades which will modify properties of wands.
-
-
 ## Servers
 
 Feel free to add your BetterPotter server to this list!
