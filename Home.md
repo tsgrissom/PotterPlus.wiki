@@ -20,13 +20,6 @@ NOTE: Due to configuration changes past Magic version 7.5, BetterPotter configs 
 * For Magic support, visit the [RPG MC Central Discord](https://discord.gg/KG8Tr4b) or ask on the [Magic thread](https://www.spigotmc.org/threads/magic.28645/)
 * For BetterPotter support, message me on Discord @ *Tyler#6978*
 
-## Servers
-
-Feel free to add your BetterPotter server to this list!
-
-* [Rowling's Realm](http://rowlingsrealm.com)
-* [Astoria Network](http://astoria.network/)
-
 ## Credits
 
 BetterPotter is developed with [Atom](https://atom.io/) and would not be possible without the amazing [Magic plugin](http://github.com/elBukkit/MagicPlugin).
