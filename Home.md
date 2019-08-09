@@ -10,15 +10,15 @@ NOTE: Due to configuration changes past Magic version 7.5, BetterPotter configs 
 
 * Grab your copy of [Magic](https://www.spigotmc.org/resources/magic.1056/).
 * Place the JAR into your `/plugins/` folder and restart your server.
-* Verify you have installed the latest version of Magic by performing `/magic`.
+* Verify you have installed the latest version of Magic by performing `/magic` in-game.
 * Place the contents of the latest BetterPotter files into your `/plugins/Magic/` folder, replacing any existing contents.
 * Restart your server once more.
 * Configure to your liking!
 
 #### Need support?
 
-* For Magic support, visit the [RPG MC Central Discord](https://discord.gg/KG8Tr4b) or ask on the [Magic thread](https://www.spigotmc.org/threads/magic.28645/)
-* For BetterPotter support, message me on Discord @ *Tyler#6978*
+* For Magic support, visit the [Official Magic Discord](https://discord.gg/mTqvSqp) or ask on the [Magic thread](https://www.spigotmc.org/threads/magic.28645/)
+* For BetterPotter support, message me on Discord @ *T0xicTyler#6978*
 
 ## Credits
 
