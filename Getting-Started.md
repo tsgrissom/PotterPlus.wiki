@@ -13,9 +13,18 @@ NOTE: Due to configuration changes past Magic version 7.5, BetterPotter configs 
 
 ## Setup
 
-Certain spells should be attached to [NPCs](https://github.com/elBukkit/MagicPlugin/wiki/NPC)
+Progression in BetterPotter is, by default, made to work through NPCs. You could likely make any NPC plugin work, but the one that Magic and BetterPotter recommend is [Citizens](https://www.spigotmc.org/resources/citizens.13811/). Magic integrates directly
 
-It's fairly simple to set up NPCs, but there's a few key NPC spells that will help you set up progression for your players. 
+This is generally how the server should flow for new players:
+
+1. Player joins server. They obtain a Wand Ticket (`ticket`)
+2. Player takes their Wand Ticket to an NPC which casts the `ollivander` spell on them.
+3. Player trades their Wand Ticket (`ticket`) for a Wand Box (`randomizedpotterwand`)
+4. Player opens the Wand Box and gets their wand.
+5. Player attends a class, beats a quest, etc. and obtains Academic Credits.
+6. Player spends their Academic Credits at an NPC which casts `spellshop` on them.
+7. Player can purchase spells from this Spell Shop.
+8. Once the player has obtained all the spells for their level, they need just one more spell before graduation. This spell is not obtainable in the `spellshop`. It is up to the server to decide how the player gets this spell to graduate.
 
 ### Essential Spells
 
