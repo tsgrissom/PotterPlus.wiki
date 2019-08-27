@@ -2,18 +2,7 @@
 
 > BetterPotter is a configuration of NathanWolf's [Magic plugin](https://github.com/elBukkit/MagicPlugin) based on the Harry Potter universe.
 
-## Installation
-
-```
-NOTE: Due to configuration changes past Magic version 7.5, BetterPotter configs *are not reverse compatible with older versions*. Make sure you are running a Magic installation of at least 7.5 or wands will not work.
-```
-
-* Grab your copy of [Magic](https://www.spigotmc.org/resources/magic.1056/).
-* Place the JAR into your `/plugins/` folder and restart your server.
-* Verify you have installed the latest version of Magic by performing `/magic` in-game.
-* Place the contents of the latest BetterPotter files into your `/plugins/Magic/` folder, replacing any existing contents.
-* Restart your server once more.
-* Configure to your liking!
+[Get started here](https://github.com/grisstyl/BetterPotter/wiki/Getting-Started)
 
 #### Need support?
 
@@ -23,3 +12,7 @@ NOTE: Due to configuration changes past Magic version 7.5, BetterPotter configs 
 ## Credits
 
 BetterPotter is developed with [Atom](https://atom.io/) and would not be possible without the amazing [Magic plugin](http://github.com/elBukkit/MagicPlugin).
+
+**Resource Pack Credits**
+
+Sound effects included with the BetterPotter resource pack were sourced from [FreeSFX.co.uk](http://www.freesfx.co.uk) and [Zapsplat.com](https://www.zapsplat.com)
