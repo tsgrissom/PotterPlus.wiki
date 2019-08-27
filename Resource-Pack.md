@@ -10,3 +10,19 @@ Eventual goals of this resource pack include
 * 3D wand models to really immerse the player.
 * Custom sounds. These are already partially implemented but the goal is to use them in spells, etc.
 * Be the same size if not smaller than the default Magic resource packs.
+
+## This versus Magic resource packs
+
+* Removes chain armor model and textures that were changed by the Potter pack.
+* Removes flute and lightsaber noises that are unnecessary and take up space.
+* Adds custom sounds for use in spells, etc.
+
+## Custom sounds
+
+This resource pack adds custom sounds on top of the ones already introduced by the Magic resource packs. These sounds are:
+* `betterpotter.blink`
+* `betterpotter.dark_whoosh`
+* `betterpotter.evil_whoosh`
+* `betterpotter.ignite`
+* `betterpotter.whoosh`
+* `betterpotter.swish`
