@@ -44,4 +44,4 @@ This is generally how the server should flow for new players:
 
 `randomizedpotterwand` is the wand box that players will receive when they trade their `ticket` at an `wandshop` NPC. This wand box will open and give them their wand when they select it in their inventory.
 
-`ac` is Academic Credits which are the currency the player will obtain through whatever you choose (slaying monsters, attending classes, completing quests, etc.) The player will trade `ac` at a `spellshop` NPC for new spells.
+`ac` is Academic Credits which are the currency the player will obtain through whatever you choose (slaying monsters, attending classes, completing quests, etc.) The player will trade `ac` at a `spellshop` NPC for new spells. NOTE: Do `/mgive <player> ac <amount>` to give automatically deposit the AC in the player's account. Alternatively, use `/mgive <player> ac|<amount>` to give AC as an item they can manually deposit.
