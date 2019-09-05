@@ -18,7 +18,7 @@ Progression in BetterPotter is, by default, made to work through NPCs. You could
 This is generally how the server should flow for new players:
 
 1. Player joins server. They obtain a Wand Ticket (`ticket`)
-2. Player takes their Wand Ticket to an NPC which casts the `ollivander` spell on them.
+2. Player takes their Wand Ticket to an NPC which casts the `wandshop` spell on them.
 3. Player trades their Wand Ticket (`ticket`) for a Wand Box (`randomizedpotterwand`)
 4. Player opens the Wand Box and gets their wand.
 5. Player attends a class, beats a quest, etc. and obtains Academic Credits.
@@ -30,7 +30,7 @@ This is generally how the server should flow for new players:
 
 > TIP: Test spells with /cast <spell-key> in-game.
 
-`ollivander` is the spell for the player to trade the Wand Ticket they receive when they first join the server.
+`wandshop` is the spell for the player to trade the Wand Ticket they receive when they first join the server.
 
 `spellshop` is the spell for the player to spend Academic Credits on new spells and progressing their knowledge.
 
@@ -42,6 +42,6 @@ This is generally how the server should flow for new players:
 
 `ticket` is the wand ticket players will receive when they first join the server.
 
-`randomizedpotterwand` is the wand box that players will receive when they trade their `ticket` at an `ollivander` NPC. This wand box will open and give them their wand when they select it in their inventory.
+`randomizedpotterwand` is the wand box that players will receive when they trade their `ticket` at an `wandshop` NPC. This wand box will open and give them their wand when they select it in their inventory.
 
 `ac` is Academic Credits which are the currency the player will obtain through whatever you choose (slaying monsters, attending classes, completing quests, etc.) The player will trade `ac` at a `spellshop` NPC for new spells.
