@@ -32,3 +32,7 @@ Sound effects included with the BetterPotter resource pack were sourced from [Fr
 ## Disabling BetterPotter Resource Pack
 
 If you wish to disable the BetterPotter resource pack in favor of the Potter RP provided by Magic, simply remove the `resource_pack` line from the `config.yml`.
+
+Alternatively, if you don't want the resource pack or use another plugin to manage resource packs, you can disable all Magic-managed RPs by replacing the `resource_pack` line from the `config.yml` with the following:
+
+`resource_pack: ""`
