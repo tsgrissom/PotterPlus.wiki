@@ -26,3 +26,9 @@ This resource pack adds custom sounds on top of the ones already introduced by t
 * `betterpotter.ignite`
 * `betterpotter.whoosh`
 * `betterpotter.swish`
+
+Sound effects included with the BetterPotter resource pack were sourced from [FreeSFX.co.uk](http://www.freesfx.co.uk) and [Zapsplat.com](https://www.zapsplat.com)
+
+## Disabling BetterPotter Resource Pack
+
+If you wish to disable the BetterPotter resource pack in favor of the Potter RP provided by Magic, simply remove the `resource_pack` line from the `config.yml`.
