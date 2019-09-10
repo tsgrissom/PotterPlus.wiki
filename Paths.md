@@ -157,3 +157,7 @@ Alternatively, you could remove the hidden required spell requirement by going t
 * Avada Kedavra
 * Crucio
 * Imperio
+
+## Post-Graduation Pathing
+
+As of right now there is a post-graduation pathing system in place but it has no effects on gameplay. From a `chooseyourpath` NPC, graduates can select from one of three post-grad careers which are designed through Magic classes (`auror`, `professor`, `darkwizard`). These careers will eventually grant bonuses in the form of more spells to learn, passive buffs, superior mana regeneration, etc.
