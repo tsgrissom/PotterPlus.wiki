@@ -13,6 +13,20 @@
 
 BetterPotter is developed with [Atom](https://atom.io/) and would not be possible without the amazing [Magic plugin](http://github.com/elBukkit/MagicPlugin).
 
+**Atom packages**
+
+* color-picker
+* color-tabs
+* duplicate-line-or-selection
+* file-icons
+* intentions
+* linter
+* linter-ui-default
+* markdown-writer
+* minimap
+* pigments
+* project-sidebar
+
 **Other credits**
 
 Linter - [yamllint](https://yamllint.readthedocs.io/en/stable/)
