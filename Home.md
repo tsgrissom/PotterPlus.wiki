@@ -13,6 +13,8 @@
 
 BetterPotter is developed with [Atom](https://atom.io/) and would not be possible without the amazing [Magic plugin](http://github.com/elBukkit/MagicPlugin).
 
-**Resource Pack Credits**
+**Other credits**
 
-Sound effects included with the BetterPotter resource pack were sourced from [FreeSFX.co.uk](http://www.freesfx.co.uk) and [Zapsplat.com](https://www.zapsplat.com)
+Linter - [yamllint](https://yamllint.readthedocs.io/en/stable/)
+
+Sound effects - [Zapsplat.com](https://www.zapsplat.com) and [FreeSFX.co.uk](http://www.freesfx.co.uk)
