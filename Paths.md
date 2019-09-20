@@ -6,7 +6,7 @@ In addition to the spells they have purchased, there is one more required spell 
 
 Alternatively, you could remove the hidden required spell requirement by going through each year file and removing the `required_spells` block and placing the required spell into the `spells` list.
 
-[Click here](https://github.com/grisstyl/BetterPotter/tree/master/paths) to view path setup
+[Click here to view path setup](https://github.com/grisstyl/BetterPotter/tree/master/paths)
 
 ## Post-Graduation Pathing
 
