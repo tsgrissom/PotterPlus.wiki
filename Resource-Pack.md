@@ -1,5 +1,3 @@
-# BetterPotter Resource Pack
-
 There is a BetterPotter resource pack that is included in the default BetterPotter setup. This resource pack is based on combined aspects of NathanWolf's Magic plugin's survival and potter examples.
 
 Goals for this resource pack
