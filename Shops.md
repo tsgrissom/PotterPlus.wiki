@@ -10,5 +10,11 @@ There is an assortment of shops provided by BetterPotter by default. Shops in Ma
 * `bookshop`
 * `broomshop`
 * `potionshop`
+* `potionshop_ingredients`
+* `potionshop_potions`
 
 For currency, `bookshop`, `broomshop`, and `potionshop` all use Galleons. To give players galleons, do `/mgive <player> galleon [amount]`.
+
+#### Potion Shop
+
+The `potionshop` shop is now a menu that has two options, ingredients (`potionshop_ingredients`) or potions (`potionshop_potions`) which cast spells bringing up the respective shop.
