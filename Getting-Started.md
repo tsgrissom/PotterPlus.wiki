@@ -13,7 +13,7 @@ NOTE: Due to configuration changes past Magic version 7.5, BetterPotter configs 
 
 ## Setup
 
-Progression in BetterPotter is, by default, made to work through NPCs. You could likely make any NPC plugin work, but the one that Magic and BetterPotter recommend is [Citizens](https://www.spigotmc.org/resources/citizens.13811/). Magic integrates directly
+Progression in BetterPotter is, by default, made to work through NPCs. You could likely make any NPC plugin work, but the one that Magic and BetterPotter recommends (and directly integrates with) is [Citizens](https://www.spigotmc.org/resources/citizens.13811/).
 
 This is generally how the server should flow for new players:
 
