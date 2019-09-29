@@ -18,12 +18,29 @@ Eventual goals of this resource pack include
 ## Custom sounds
 
 This resource pack adds custom sounds on top of the ones already introduced by the Magic resource packs. These sounds are:
-* `betterpotter.blink`
+* `betterpotter.block`
+* `betterpotter.cast_blast`
+* `betterpotter.cast_break`
+* `betterpotter.cast_fire`
+* `betterpotter.cast_fire_unique`
+* `betterpotter.cast_quiet`
+* `betterpotter.cast_sharp`
+* `betterpotter.cast_sharp_alt`
+* `betterpotter.glass`
+* `betterpotter.impact`
+* `betterpotter.potion_brew`
+* `betterpotter.quick_cast`
+* `betterpotter.teleport`
+* `betterpotter.whip`
+* `betterpotter.whoosh_loud`
+* `betterpotter.zap`
 * `betterpotter.dark_whoosh`
 * `betterpotter.evil_whoosh`
 * `betterpotter.ignite`
 * `betterpotter.whoosh`
 * `betterpotter.swish`
+
+[Magic RP sounds](https://github.com/elBukkit/MagicPlugin/wiki/Sound) (Some have been removed from the BetterPotter pack)
 
 Sound effects included with the BetterPotter resource pack were sourced from [FreeSFX.co.uk](http://www.freesfx.co.uk) and [Zapsplat.com](https://www.zapsplat.com)
 
