@@ -11,6 +11,10 @@ NOTE: Due to configuration changes past Magic version 7.5, BetterPotter configs 
 * Restart your server once more.
 * Configure to your liking!
 
+## Optional requirements
+
+BetterPotter now features a re-worked Lumos Solem which throws an actual light source that will stick anywhere to be more faithful to the lore. Requires [LightAPI](https://www.spigotmc.org/resources/lightapi-fork.48247/). Magic recognizes that there is *potential* for light sources to not be properly undone. To revert to old Lumos Solem and not need LightAPI, use [this](file).
+
 ## Setup
 
 Progression in BetterPotter is, by default, made to work through NPCs. You could likely make any NPC plugin work, but the one that Magic and BetterPotter recommends (and directly integrates with) is [Citizens](https://www.spigotmc.org/resources/citizens.13811/).
