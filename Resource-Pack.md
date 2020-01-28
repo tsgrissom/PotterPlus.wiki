@@ -15,6 +15,28 @@ Eventual goals of this resource pack include
 * Removes flute and lightsaber noises that are unnecessary and take up space.
 * Adds custom sounds for use in spells, etc.
 
+## Custom models
+
+This resource pack adds new models and textures for you to utilize.
+
+### Wands
+
+* Black default wand -> `/minecraft:give @s wooden_hoe{CustomModelData:1}`
+* Brown default wand -> `/minecraft:give @s wooden_hoe{CustomModelData:2}`
+* White default wand -> `/minecraft:give @s wooden_hoe{CustomModelData:3}`
+* Harry Potter's wand -> `/minecraft:give @s wooden_hoe{CustomModelData:10}`
+* The Elder Wand -> `/minecraft:give @s wooden_hoe{CustomModelData:11}`
+
+### Hats
+
+* Gryffindor scarf -> `/minecraft:give @s iron_ingot{CustomModelData:1}`
+* Slytherin scarf -> `/minecraft:give @s iron_ingot{CustomModelData:2}`
+
+### Misc. Items
+
+* Wand box -> `/minecraft:give @s wooden_hoe{CustomModelData:100}`
+* Marauder's Map -> `/minecraft:give @s wooden_hoe{CustomModelData:101}
+
 ## Custom sounds
 
 This resource pack adds custom sounds on top of the ones already introduced by the Magic resource packs. These sounds are:
