@@ -5,7 +5,7 @@ Goals for this resource pack
 * Keep it as modular as possible. The end-user should be able to take the pieces that they want and leave the rest.
 
 Eventual goals of this resource pack include
-* 3D wand models to really immerse the player.
+* More 3D models.
 * Custom sounds. These are already partially implemented but the goal is to use them in spells, etc.
 * Be the same size if not smaller than the default Magic resource packs.
 
