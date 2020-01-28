@@ -35,7 +35,7 @@ This resource pack adds new models and textures for you to utilize.
 ### Misc. Items
 
 * Wand box -> `/minecraft:give @s wooden_hoe{CustomModelData:100}`
-* Marauder's Map -> `/minecraft:give @s wooden_hoe{CustomModelData:101}
+* Marauder's Map -> `/minecraft:give @s wooden_hoe{CustomModelData:101}`
 
 ## Custom sounds
 
