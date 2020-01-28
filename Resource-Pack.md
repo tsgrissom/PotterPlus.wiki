@@ -24,13 +24,22 @@ This resource pack adds new models and textures for you to utilize.
 * Black default wand -> `/minecraft:give @s wooden_hoe{CustomModelData:1}`
 * Brown default wand -> `/minecraft:give @s wooden_hoe{CustomModelData:2}`
 * White default wand -> `/minecraft:give @s wooden_hoe{CustomModelData:3}`
+
 * Harry Potter's wand -> `/minecraft:give @s wooden_hoe{CustomModelData:10}`
 * The Elder Wand -> `/minecraft:give @s wooden_hoe{CustomModelData:11}`
+* Narcissa Malfoy's wand -> `/minecraft:give @s wooden_hoe{CustomModelData:12}`
+
+### Brooms
+
+* Firebolt -> `/minecraft:give @s wooden_hoe{CustomModelData:200}`
+* Nimbus 2000 -> `/minecraft:give @s wooden_hoe{CustomModelData:201}`
+* Nimbus 2001 -> `/minecraft:give @s wooden_hoe{CustomModelData:202}`
 
 ### Hats
 
 * Gryffindor scarf -> `/minecraft:give @s iron_ingot{CustomModelData:1}`
 * Slytherin scarf -> `/minecraft:give @s iron_ingot{CustomModelData:2}`
+* Sorting hat -> `/minecraft:give @s iron_ingot{CustomModelData:3}`
 
 ### Misc. Items
 
