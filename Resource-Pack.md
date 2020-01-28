@@ -6,14 +6,8 @@ Goals for this resource pack
 
 Eventual goals of this resource pack include
 * More 3D models.
-* Custom sounds. These are already partially implemented but the goal is to use them in spells, etc.
+* More sound effects.
 * Be the same size if not smaller than the default Magic resource packs.
-
-## This versus Magic resource packs
-
-* Removes chain armor model and textures that were changed by the Potter pack.
-* Removes flute and lightsaber noises that are unnecessary and take up space.
-* Adds custom sounds for use in spells, etc.
 
 ## Custom models
 
