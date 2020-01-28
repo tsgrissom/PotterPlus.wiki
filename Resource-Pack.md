@@ -25,6 +25,8 @@ This resource pack adds new models and textures for you to utilize.
 
 ### Brooms
 
+> **Credit:** Broom models and textures provided by Droobledore for sole use with the Magic plugin
+
 * Firebolt -> `/minecraft:give @s wooden_hoe{CustomModelData:200}`
 * Nimbus 2000 -> `/minecraft:give @s wooden_hoe{CustomModelData:201}`
 * Nimbus 2001 -> `/minecraft:give @s wooden_hoe{CustomModelData:202}`
