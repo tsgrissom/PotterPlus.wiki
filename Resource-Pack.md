@@ -22,6 +22,8 @@ This resource pack adds new models and textures for you to utilize.
 * Harry Potter's wand -> `/minecraft:give @s wooden_hoe{CustomModelData:10}`
 * The Elder Wand -> `/minecraft:give @s wooden_hoe{CustomModelData:11}`
 * Narcissa Malfoy's wand -> `/minecraft:give @s wooden_hoe{CustomModelData:12}`
+* Ron Weasley's first wand -> `/minecraft:give @s wooden_hoe{CustomModelData:13}`
+* Bellatrix Lestrange's first wand -> `/minecraft:give @s wooden_hoe{CustomModelData:14}`
 
 ### Brooms
 
