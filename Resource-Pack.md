@@ -1,3 +1,5 @@
+# Resource Pack
+
 There is a BetterPotter resource pack that is included in the default BetterPotter setup. This resource pack is based the [John Smith Legacy pack](https://www.johnsmithlegacy.co.uk/) with combined aspects of NathanWolf's Magic plugin's survival and potter examples along with custom assets. Custom sounds credited below.
 
 ## Custom models
