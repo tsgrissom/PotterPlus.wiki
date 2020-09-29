@@ -1,13 +1,4 @@
-There is a BetterPotter resource pack that is included in the default BetterPotter setup. This resource pack is based on combined aspects of NathanWolf's Magic plugin's survival and potter examples.
-
-Goals for this resource pack
-* Avoid bloat. Remove unnecessary aspects of the Magic resource pack to cut down on file size and get new people right into the game.
-* Keep it as modular as possible. The end-user should be able to take the pieces that they want and leave the rest.
-
-Eventual goals of this resource pack include
-* More 3D models.
-* More sound effects.
-* Be the same size if not smaller than the default Magic resource packs.
+There is a BetterPotter resource pack that is included in the default BetterPotter setup. This resource pack is based the [John Smith Legacy pack](https://www.johnsmithlegacy.co.uk/) with combined aspects of NathanWolf's Magic plugin's survival and potter examples along with custom assets. Custom sounds credited below.
 
 ## Custom models
 
