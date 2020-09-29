@@ -30,5 +30,7 @@ BetterPotter is developed with [Atom](https://atom.io/) and would not be possibl
 **Other credits**
 
 Linter - [yamllint](https://yamllint.readthedocs.io/en/stable/)
+
 John Smith Legacy resource pack - [johnsmithlegacy.co.uk](https://www.johnsmithlegacy.co.uk/)
+
 Sound effects - [Zapsplat.com](https://www.zapsplat.com) and [FreeSFX.co.uk](http://www.freesfx.co.uk)
