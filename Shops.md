@@ -5,6 +5,7 @@ There is an assortment of shops provided by BetterPotter by default. Shops in Ma
 > TIP: You can demo these spells by performing `/cast <spell-key>`
 
 * `spellshop`
+* [`masteryspellshop`](https://github.com/grisstyl/BetterPotter/wiki/Mastery-Spells)
 * `upgrades`
 * `wandshop`
 * `bookshop`
