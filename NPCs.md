@@ -5,7 +5,7 @@ Available NPC spells:
 * `finalspellshop`
 * `progressmenu`
 * `upgrades`
-* `appearanceshop`
+* `appearances`
 * `wandshop`
 * `bookshop`
 * `broomshop`
