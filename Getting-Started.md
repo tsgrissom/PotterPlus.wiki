@@ -28,7 +28,7 @@ This is generally how the server should flow for new players:
 5. Player attends a class, beats a quest, etc. and obtains Academic Credits.
 6. Player spends their Academic Credits at an NPC which casts `spellshop` on them.
 7. Player can purchase spells from this Spell Shop.
-8. Once the player has obtained all the spells for their class year, they need just one more spell before graduation to the next year. This spell is not obtainable in the `spellshop`. It is up to the server to decide how the player gets this spell to graduate. See the [Mastery Spells](https://github.com/grisstyl/BetterPotter/wiki/Mastery-Spells) section.
+8. Once the player has obtained all the spells for their class year, they need just one more spell before graduation to the next year. This spell is not obtainable in the `spellshop`. It is up to the server to decide how the player gets this spell to graduate. See the [Final Spells](https://github.com/grisstyl/BetterPotter/wiki/Final-Spells) section.
 
 ### Essential Spells
 
@@ -38,7 +38,7 @@ This is generally how the server should flow for new players:
 
 `spellshop` is the spell for the player to spend Academic Credits on new spells and progressing their knowledge.
 
-[`masteryspellshop`](https://github.com/grisstyl/BetterPotter/wiki/Mastery-Spells) is the spell for the player to spend Completion Credits on mastery spell books to finish their year.
+[`finalspellshop`](https://github.com/grisstyl/BetterPotter/wiki/Final-Spells) is the spell for the player to spend Completion Credits on final spell books to finish their year.
 
 `upgrades` is the spell for the player to view their progression. The more they cast a spell, the stronger that spell becomes.
 
@@ -61,4 +61,4 @@ As direct deposit: `/mgive <player> <currency> <amount>`
 
 `ac` is Academic Credits which are the currency the player will obtain through whatever you choose (slaying monsters, attending classes, completing quests, etc.) The player will trade Academic Credits at a `spellshop` NPC for new spells.
 
-`cc` is Completion Credits. More on those in the [Mastery Spells](https://github.com/grisstyl/BetterPotter/wiki/Mastery-Spells) section.
+`cc` is Completion Credits. More on those in the [Final Spells](https://github.com/grisstyl/BetterPotter/wiki/Final-Spells) section.
