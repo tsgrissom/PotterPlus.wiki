@@ -2,8 +2,10 @@ There's several NPC oriented spells for shops, spells, etc. You can alternativel
 
 Available NPC spells:
 * `spellshop`
-* `masteryspellshop`
+* `finalspellshop`
+* `progressmenu`
 * `upgrades`
+* `appearanceshop`
 * `wandshop`
 * `bookshop`
 * `broomshop`
