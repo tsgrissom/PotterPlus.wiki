@@ -5,16 +5,16 @@ There is an assortment of shops provided by BetterPotter by default. Shops in Ma
 > TIP: You can demo these spells by performing `/cast <spell-key>`
 
 * `spellshop`
-* [`masteryspellshop`](https://github.com/grisstyl/BetterPotter/wiki/Mastery-Spells)
-* `upgrades`
+* [`finalspellshop`](https://github.com/grisstyl/BetterPotter/wiki/Final-Spells)
 * `wandshop`
 * `bookshop`
 * `broomshop`
 * `potionshop`
+* `legendarypotionshop`
 * `potionshop_ingredients`
 * `potionshop_potions`
 
-For currency, `bookshop`, `broomshop`, and `potionshop` all use Galleons. To give players galleons, do `/mgive <player> galleon [amount]`.
+For currency, `bookshop`, `broomshop`, `potionshop`, and `legendarypotionshop` all use Galleons. To give players galleons, do `/mgive <player> galleon [amount]`.
 
 #### Potion Shop
 
