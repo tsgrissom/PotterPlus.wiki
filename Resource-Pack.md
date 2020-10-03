@@ -6,38 +6,70 @@ This resource pack adds new models and textures for you to utilize.
 
 ### Wands
 
-* Black default wand -> `/minecraft:give @s wooden_hoe{CustomModelData:1}`
-* Brown default wand -> `/minecraft:give @s wooden_hoe{CustomModelData:2}`
-* White default wand -> `/minecraft:give @s wooden_hoe{CustomModelData:3}`
-
-* Harry Potter's wand -> `/minecraft:give @s wooden_hoe{CustomModelData:10}`
-* The Elder Wand -> `/minecraft:give @s wooden_hoe{CustomModelData:11}`
-* Narcissa Malfoy's wand -> `/minecraft:give @s wooden_hoe{CustomModelData:12}`
-* Ron Weasley's first wand -> `/minecraft:give @s wooden_hoe{CustomModelData:13}`
-* Bellatrix Lestrange's first wand -> `/minecraft:give @s wooden_hoe{CustomModelData:14}`
+| Name | Id |
+|------|----|
+| Black wand | wooden_hoe{CustomModelData:1} |
+| Brown wand | wooden_hoe{CustomModelData:2} |
+| White wand | wooden_hoe{CustomModelData:3} |
+| Light brown wand | wooden_hoe{CustomModelData:4} |
+| Grey wand | wooden_hoe{CustomModelData:5} |
+| Harry Potter wand | wooden_hoe{CustomModelData:10} |
+| Elder wand | wooden_hoe{CustomModelData:11} |
+| Narcissa Malfoy wand | wooden_hoe{CustomModelData:12} |
+| Ron Weasley first wand | wooden_hoe{CustomModelData:13} |
+| Bellatrix Lestrange first wand | wooden_hoe{CustomModelData:14} |
+| Draco Malfoy wand | wooden_hoe{CustomModelData:15} |
 
 ### Brooms
 
 > Broom models and textures provided by Droobledore for sole use with the Magic plugin.
 
-* Firebolt -> `/minecraft:give @s wooden_hoe{CustomModelData:200}`
-* Nimbus 2000 -> `/minecraft:give @s wooden_hoe{CustomModelData:201}`
-* Nimbus 2001 -> `/minecraft:give @s wooden_hoe{CustomModelData:202}`
+| Name | Id |
+|------|----|
+| Firebolt | wooden_hoe{CustomModelData:200} |
+| Nimbus 2000 | wooden_hoe{CustomModelData:201} |
+| Nimbus 2001 | wooden_hoe{CustomModelData:202} |
 
 ### Hats
 
-* Gryffindor scarf -> `/minecraft:give @s iron_ingot{CustomModelData:1}`
-* Slytherin scarf -> `/minecraft:give @s iron_ingot{CustomModelData:2}`
-* Sorting hat -> `/minecraft:give @s iron_ingot{CustomModelData:3}`
+| Name | Id |
+|------|----|
+| Gryffindor scarf | iron_ingot{CustomModelData:1} |
+| Slytherin scarf | iron_ingot{CustomModelData:2} |
+| Sorting hat | iron_ingot{CustomModelData:3} |
 
 ### Misc. Items
 
-* Wand box -> `/minecraft:give @s wooden_hoe{CustomModelData:100}`
-* Marauder's Map -> `/minecraft:give @s wooden_hoe{CustomModelData:101}`
+| Name | Id |
+|------|----|
+| Wand box | wooden_hoe{CustomModelData:100} |
+| Marauder's Map | wooden_hoe{CustomModelData:101} |
+
+## Symbols
+
+There are some symbols included in the resource pack for use with GUIs.
+
+| Name | Id |
+|------|----|
+| Arrow down | iron_axe{CustomModelData:1} |
+| Arrow left | iron_axe{CustomModelData:2} |
+| Arrow right | iron_axe{CustomModelData:3} |
+| Arrow up | iron_axe{CustomModelData:4} |
+| AC | iron_axe{CustomModelData:5} |
+| CC | iron_axe{CustomModelData:6} |
+| Ellipses | iron_axe{CustomModelData:7} |
+| Exclamation gold | iron_axe{CustomModelData:8} |
+| Exclamation white | iron_axe{CustomModelData:9} |
+| No | iron_axe{CustomModelData:10} |
+| Yes | iron_axe{CustomModelData:11} |
+| Mxp | iron_axe{CustomModelData:12} |
+| Question gold | iron_axe{CustomModelData:13} |
+| Question white| iron_axe{CustomModelData:14} |
 
 ## Custom sounds
 
 This resource pack adds custom sounds on top of the ones already introduced by the Magic resource packs. These sounds are:
+
 * `betterpotter.block`
 * `betterpotter.cast_blast`
 * `betterpotter.cast_break`
