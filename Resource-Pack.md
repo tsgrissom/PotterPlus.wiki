@@ -1,6 +1,8 @@
-[Latest Resource Pack](https://github.com/grisstyl/BetterPotter/tree/master/ResourcePack)
+[View latest resource pack](https://github.com/grisstyl/BetterPotter/tree/master/ResourcePack)
 
-There is a BetterPotter resource pack that is included in the default BetterPotter setup. This resource pack is based the [John Smith Legacy pack](https://www.johnsmithlegacy.co.uk/) with combined aspects of NathanWolf's Magic plugin's survival and potter examples along with custom assets. Custom sounds credited below.
+[Credits](https://github.com/grisstyl/BetterPotter/wiki/Credits)
+
+BetterPotter's resource pack is included in the default BetterPotter setup. This resource pack's primary look is using the [John Smith Legacy pack](https://www.johnsmithlegacy.co.uk/) with combined aspects of NathanWolf's Magic plugin's resource pack along with custom assets. View the credits link above for specific credits to the artists.
 
 ## Custom models
 
@@ -96,9 +98,9 @@ This resource pack adds custom sounds on top of the ones already introduced by t
 
 [Magic RP sounds](https://github.com/elBukkit/MagicPlugin/wiki/Sound) (Some have been removed from the BetterPotter pack)
 
-Sound effects included with the BetterPotter resource pack were sourced from [FreeSFX.co.uk](http://www.freesfx.co.uk) and [Zapsplat.com](https://www.zapsplat.com)
-
 ## Disabling BetterPotter Resource Pack
+
+> Something to note: BetterPotter has completely done away with the old icon mappings for spell icons, wands, etc. Disabling the BetterPotter resource pack entirely will result in broken spell icons, wands, etc. 
 
 If you wish to disable the BetterPotter resource pack in favor of the Potter RP provided by Magic, simply remove the `resource_pack` line from the `config.yml`.
 
