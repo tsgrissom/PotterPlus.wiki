@@ -1,9 +1,3 @@
-## Installation
-
-```
-NOTE: Due to configuration changes past Magic version 7.5, BetterPotter configs *are not reverse compatible with older versions*. Make sure you are running a Magic installation of at least 7.5 or wands will not work.
-```
-
 ### Installing Magic
 
 * Grab your copy of [Magic](https://www.spigotmc.org/resources/magic.1056/).
