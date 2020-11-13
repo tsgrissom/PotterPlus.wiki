@@ -4,16 +4,32 @@
 NOTE: Due to configuration changes past Magic version 7.5, BetterPotter configs *are not reverse compatible with older versions*. Make sure you are running a Magic installation of at least 7.5 or wands will not work.
 ```
 
+### Installing Magic
+
 * Grab your copy of [Magic](https://www.spigotmc.org/resources/magic.1056/).
 * Place the JAR into your `/plugins/` folder and restart your server.
 * Verify you have installed the latest version of Magic by performing `/magic` in-game.
-* Place the contents of the latest BetterPotter files into your `/plugins/Magic/` folder, replacing any existing contents.
-* Restart your server once more.
-* Configure to your liking!
 
-## Optional requirements
+### Automatic installation
 
-BetterPotter now features a re-worked Lumos Solem which throws an actual light source that will stick anywhere to be more faithful to the lore. Requires [LightAPI](https://www.spigotmc.org/resources/lightapi-fork.48247/). Magic recognizes that there is *potential* for light sources to not be properly undone. To revert to old Lumos Solem and not need LightAPI, use [this](file).
+In Magic 8.0+ there is a mechanism for loading examples from GitHub, allowing you to install BetterPotter with commands and begin to configure it yourself.
+
+1. `/mconfig example fetch betterpotter https://github.com/grisstyl/BetterPotter/archives/master.zip`
+2. `/mconfig example set betterpotter`
+
+Every time you want to update BetterPotter, simply re-fetch and set the example.
+
+### Manual installation
+
+If you would rather manually install BetterPotter, you can do so by following these steps. Note that it will be more difficult to tailor BetterPotter to your specific needs.
+
+1. Download the latest BetterPotter zip from [here](https://github.com/grisstyl/BetterPotter/archive/master.zip)
+2. Extract the zip's contents to your `/plugins/Magic/` folder
+3. Restart your server
+
+## Requirements
+
+BetterPotter now features a re-worked Lumos Solem which throws an actual light source that will stick anywhere to be more faithful to the lore. Requires [LightAPI](https://www.spigotmc.org/resources/lightapi-fork.48247/). Magic recognizes that there is *potential* for light sources to not be properly undone.
 
 ## Setup
 
