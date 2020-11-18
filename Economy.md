@@ -1,6 +1,6 @@
-BetterPotter's economy has a couple things to take note of.
+PotterPlus' economy has a couple things to take note of.
 
-[Shops](https://github.com/grisstyl/BetterPotter/wiki/Shops)
+[Shops](https://github.com/grisstyl/PotterPlus/wiki/Shops)
 
 ## Currency
 
@@ -20,7 +20,7 @@ Galleons are the primary currency used for buying material things in the world. 
 
 ### Academic Credits `ac`
 
-Academic Credits are the currency you obtain from doing classes, completing questlines, etc. as determined by the server. AC can be spent at a `spellshop` to purchase new spells for your current year. Once the player has obtained all of the spells for their [year](https://github.com/grisstyl/BetterPotter/wiki/Paths), they need to obtain the [final spell](https://github.com/grisstyl/BetterPotter/wiki/Final-Spells).
+Academic Credits are the currency you obtain from doing classes, completing questlines, etc. as determined by the server. AC can be spent at a `spellshop` to purchase new spells for your current year. Once the player has obtained all of the spells for their [year](https://github.com/grisstyl/PotterPlus/wiki/Paths), they need to obtain the [final spell](https://github.com/grisstyl/PotterPlus/wiki/Final-Spells).
 
 #### Examples
 
