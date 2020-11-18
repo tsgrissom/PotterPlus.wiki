@@ -13,7 +13,7 @@ File structure in PotterPlus is designed in such a way so that it can be clear w
 
 To customize your PotterPlus setup, I recommend following the [getting started instructions](https://github.com/grisstyl/PotterPlus/wiki/Getting-Started) to install via loading it as an example. This will allow you to write your own configuration on top of PotterPlus without needing to navigate the complex file structure.
 
-For example, if you wanted to turn Stupefy blue as it has appeared in some portrayals, you could do the following in your `spells.yml`:
+For example, if you wanted to turn Stupefy from red to blue as it has appeared in some video game portrayals, you could do the following in your `spells.yml`:
 
 ```
 stupefy:
