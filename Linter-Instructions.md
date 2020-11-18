@@ -1,6 +1,6 @@
-BetterPotter uses [yamllint](https://yamllint.readthedocs.io/en/stable/) to ensure that all YAML files follow good conventions. You can run this linter on your own variants of Magic configuration to follow the same conventions BetterPotter outlines.
+PotterPlus uses [yamllint](https://yamllint.readthedocs.io/en/stable/) to ensure that all YAML files follow good conventions. You can run this linter on your own variants of Magic configuration to follow the same conventions PotterPlus outlines.
 
-[Linter Config File](https://github.com/grisstyl/BetterPotter/blob/master/.yamllint)
+[Linter Config File](https://github.com/grisstyl/PotterPlus/blob/master/.yamllint)
 
 ## Instructions
 
