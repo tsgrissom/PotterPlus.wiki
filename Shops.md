@@ -1,4 +1,4 @@
-There is an assortment of shops provided by BetterPotter by default. Shops in Magic are really just spells and can be attached to NPCs, ran by command blocks, etc.
+There is an assortment of shops provided by PotterPlus by default. Shops in Magic are really just spells and can be attached to NPCs, ran by command blocks, etc.
 
 ### List of Shops
 
