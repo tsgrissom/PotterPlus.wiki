@@ -1,4 +1,4 @@
-[More about file structure](https://github.com/grisstyl/PotterPlus/wiki/File-Structure-and-Configuration)
+[File structure](https://github.com/grisstyl/PotterPlus/wiki/File-Structure-and-Configuration)
 
 File structure in PotterPlus is designed in such a way so that it can be clear what is your configuration and what is added by PotterPlus. For viewing, editing, and managing YAML files, PotterPlus recommends using the program [Atom](https://atom.io/).
 
