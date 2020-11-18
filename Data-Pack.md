@@ -2,7 +2,7 @@
 
 [Credits](https://github.com/grisstyl/PotterPlus/wiki/Credits)
 
-PotterPlus' datapack is included in the default PotterPlus setup. This data pack's primary look is using the [John Smith Legacy pack](https://www.johnsmithlegacy.co.uk/) with combined aspects of NathanWolf's Magic plugin's resource pack along with custom assets. View the credits link above for specific credits to the artists.
+PotterPlus' data pack is included in the default PotterPlus setup. This data pack's primary look is using the [John Smith Legacy pack](https://www.johnsmithlegacy.co.uk/) with combined aspects of NathanWolf's Magic plugin's resource pack along with custom assets. View the credits link above for specific credits to the artists.
 
 ## Custom models
 
