@@ -1,6 +1,4 @@
-**Keep in mind that BetterPotter utilizes the features of 1.14.4 Minecraft as well as the latest Magic snapshots available [here](http://jenkins.elmakers.com/job/MagicPlugin/lastBuild/)**
-
-BetterPotter makes use of the custom crafting features of Magic for item creation, mainly potions. You can view the recipes for this configuration under the `/crafting/` folder or give yourself a recipe book by performing `/mgive recipe|<item-key>`.
+PotterPlus makes use of the custom crafting features of Magic for item creation, mainly potions. You can view the recipes for this configuration under the `/crafting/` folder or give yourself a recipe book by performing `/mgive recipe|<item-key>`.
 
 ## Potion crafting
 
