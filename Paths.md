@@ -1,4 +1,4 @@
-BetterPotter lays out a seven-year education path for servers to build upon. Each year the player will gradually purchase a set of new spells until they are ready to graduate to the next year.
+PotterPlus lays out a seven-year education path for servers to build upon. Each year the player will gradually purchase a set of new spells until they are ready to graduate to the next year.
 
 In addition to the spells they have purchased, there is one more required spell that the player must unlock before graduating to the next year. It is at the server's discretion how they want the player obtaining this spell. Personally, I'd recommend a questline that grants them the spell at the end. 
 
@@ -6,7 +6,7 @@ In addition to the spells they have purchased, there is one more required spell 
 
 Alternatively, you could remove the hidden required spell requirement by going through each year file and removing the `required_spells` block and placing the required spell into the `spells` list.
 
-[Click here to view path setup](https://github.com/grisstyl/BetterPotter/tree/master/paths)
+[Click here to view path setup](https://github.com/grisstyl/PotterPlus/tree/master/paths)
 
 ## Post-Graduation Pathing
 
