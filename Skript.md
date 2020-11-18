@@ -1,4 +1,4 @@
-BetterPotter includes a couple of [Skripts](https://github.com/grisstyl/BetterPotter/tree/master/Skripts) for usage with the [Skript](https://github.com/SkriptLang/Skript/releases) plugin.
+PotterPlus includes a couple of [Skripts](https://github.com/grisstyl/BetterPotter/tree/master/Skripts) for usage with the [Skript](https://github.com/SkriptLang/Skript/releases) plugin.
 
 ## Skripts
 
