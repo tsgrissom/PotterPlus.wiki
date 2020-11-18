@@ -2,8 +2,8 @@ PotterPlus would not be possible without the work of a few key contributors and 
 
 ### Key Contributors
 
-* T0xicTyler - Project creator and lead developer. Most if not all contributions to the actual PotterPlus base will be from me.
-* NathanWolf - Lead developer and creator of the Magic plugin. Has consulted, supported, contributed to, and quickly patched up bugs for hours on end getting PotterPlus, and Magic as a whole to that next level.
+* T0xicTyler - Project creator and lead developer. Most of the contributions to the PotterPlus configuration will be from me.
+* NathanWolf - Creator and lead developer of the Magic plugin. Has consulted, supported, contributed to, and quickly patched up bugs for hours on end getting PotterPlus, and Magic as a whole to that next level.
 
 ### Art Credits
 
