@@ -16,7 +16,7 @@ The following permission nodes are the recommended to be given to all players. T
 * `potterplus.appearance_light_brown` - Light brown default appearance
 * `potterplus.appearance_grey` - Grey default appearance
 
-The following permission nodes are tied to exclusive models you can monetize. Feel free to add your own as well!
+The following permission nodes are tied to exclusive models that you can monetize. Feel free to add your own as well!
 
 * `potterplus.appearance_harry_potter`- Harry Potter's wand exclusive appearance
 * `potterplus.appearance_elder` - Elder Wand exclusive appearance
