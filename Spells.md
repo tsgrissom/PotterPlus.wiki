@@ -2,10 +2,9 @@ Main Magic wiki page: [Custom Spells](https://github.com/elBukkit/MagicPlugin/wi
 
 Spells are a very flexible feature provided by Magic which PotterPlus uses in several ways. Some things to note:
 
-1. All spells in BP inherit from the [Potter example](https://github.com/elBukkit/MagicPlugin/wiki/Potter).
-2. That said, most spells in BP have been completely overhauled or heavily tuned to fit the new configuration.
+1. All spells in PotterPlus inherit from the [Potter example](https://github.com/elBukkit/MagicPlugin/wiki/Potter).
+2. That said, most spells in PotterPlus have been completely overhauled or heavily tuned to fit the new configuration.
 3. All spells are housed in the [spells folder](https://github.com/grisstyl/PotterPlus/tree/master/spells).
-4. Modifications to spells made by BP will never be housed in the `spells.yml` file, which is why I recommend you use that file for your changes on top of PotterPlus.
 
 ## Ways PotterPlus utilizes spells
 
