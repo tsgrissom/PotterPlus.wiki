@@ -10,7 +10,7 @@ In Magic 8.0+ there is a mechanism for loading examples from GitHub, allowing yo
 
 > Use the "potterplus" namespace argument to properly load instructions on startup.
 
-1. `/mconfig example fetch potterplus https://github.com/grisstyl/PotterPlus/archives/master.zip`
+1. `/mconfig example fetch potterplus https://github.com/grisstyl/PotterPlus/archive/master.zip`
 2. `/mconfig example set potterplus`
 
 Every time you want to update PotterPlus, simply re-fetch and set the example.
