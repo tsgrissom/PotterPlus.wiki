@@ -18,4 +18,6 @@ For currency the Book Shop, Broom Shop, Potion Shop, and Legendary Potion Shop a
 
 #### Potion Shop
 
+[Potions info](https://github.com/PotterPlus/PotterPlus/wiki/Potions)
+
 The `shop_potions` is now a menu that has two options, ingredients (`shop_potions_ingredients`) or potions (`shop_potions_potions`) which cast spells bringing up the respective shop. There is a Legendary Potion Shop (`shop_potions_legendary`) which sells more powerful potions.
