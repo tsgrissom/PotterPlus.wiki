@@ -4,18 +4,18 @@ There is an assortment of shops provided by PotterPlus by default. Shops in Magi
 
 > TIP: You can demo these spells by performing `/cast <spell-key>`
 
-* `spellshop`
-* [`finalspellshop`](https://github.com/grisstyl/BetterPotter/wiki/Final-Spells)
-* `wandshop`
-* `bookshop`
-* `broomshop`
-* `potionshop`
-* `legendarypotionshop`
-* `potionshop_ingredients`
-* `potionshop_potions`
+* `shop_spells`
+* [`shop_spells_required`](https://github.com/grisstyl/PotterPlus/wiki/Required-Spells)
+* `shop_ollivander`
+* `shop_textbooks`
+* `shop_brooms`
+* `shop_potions`
+* `shop_potions_legendary`
+* `shop_potions_ingredients`
+* `shop_potions_potions`
 
-For currency, `bookshop`, `broomshop`, `potionshop`, and `legendarypotionshop` all use Galleons. To give players galleons, do `/mgive <player> galleon [amount]`.
+For currency the Book Shop, Broom Shop, Potion Shop, and Legendary Potion Shop all use Galleons. To give players galleons, do `/mgive <player> galleon [amount]`.
 
 #### Potion Shop
 
-The `potionshop` shop is now a menu that has two options, ingredients (`potionshop_ingredients`) or potions (`potionshop_potions`) which cast spells bringing up the respective shop.
+The `shop_potions` is now a menu that has two options, ingredients (`shop_potions_ingredients`) or potions (`shop_potions_potions`) which cast spells bringing up the respective shop. There is a Legendary Potion Shop (`shop_potions_legendary`) which sells more powerful potions.
